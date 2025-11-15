@@ -1,0 +1,13 @@
+{
+  "name": "architecture-studio-platform",
+  "version": "1.0.0",
+  "description": "Architecture Studio Platform - Full Stack on Vercel",
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "install:all": "cd frontend && npm install"
+  }
+}
+
+
+
